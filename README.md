@@ -10,11 +10,11 @@ Persistent asset repository skeleton for **platform-independent ML / ONNX model 
 
 | Model ID | Platform | Archive / File | Size | SHA-256 Known |
 | --- | --- | --- | ---: | --- |
-| `karaoke` | `macos-arm64` | `QQ-Daddy-Stems-1.0.0-arm64-karaoke-2306cbdd5795e86a.pkg` | 808.88 MiB | Yes |
-| `sw6` | `macos-arm64` | `QQ-Daddy-Stems-1.0.0-arm64-sw6-d2f301b0403cbf0f.pkg` | 403.29 MiB | Yes |
-| `drumsep5` | `macos-arm64` | `QQ-Daddy-Stems-1.0.0-arm64-drumsep5-e317edee328dc5f5.pkg` | 387.44 MiB | Yes |
-| `drumsep6` | `macos-arm64` | `QQ-Daddy-Stems-1.0.0-arm64-drumsep6-08bbc3ab4d98789c.pkg` | 386.95 MiB | Yes |
-| `htdemucs` | `macos-arm64` | `QQ-Daddy-Stems-1.0.0-arm64-htdemucs-13972a300d3e8810.pkg` | 48.47 MiB | Yes |
+| `karaoke` | `all` (shared) | `QQ-Daddy-Stems-1.0.0-arm64-karaoke-2306cbdd5795e86a.pkg` | 808.88 MiB | Yes |
+| `sw6` | `all` (shared) | `QQ-Daddy-Stems-1.0.0-arm64-sw6-d2f301b0403cbf0f.pkg` | 403.29 MiB | Yes |
+| `drumsep5` | `all` (shared) | `QQ-Daddy-Stems-1.0.0-arm64-drumsep5-e317edee328dc5f5.pkg` | 387.44 MiB | Yes |
+| `drumsep6` | `all` (shared) | `QQ-Daddy-Stems-1.0.0-arm64-drumsep6-08bbc3ab4d98789c.pkg` | 386.95 MiB | Yes |
+| `htdemucs` | `all` (shared) | `QQ-Daddy-Stems-1.0.0-arm64-htdemucs-13972a300d3e8810.pkg` | 48.47 MiB | Yes |
 | `karaoke-win-x64` | `windows-x64` | `qqd-karaoke-75f521869c3aa42376a3.zip` | 811.25 MiB | Yes |
 | `sw6-win-x64` | `windows-x64` | `qqd-sw6-d2f301b0403cbf0f9606.zip` | 419.94 MiB | Yes |
 | `drumsep5-win-x64` | `windows-x64` | `qqd-drumsep5-f08c772218abf01ed1a4.zip` | 388.55 MiB | Yes |

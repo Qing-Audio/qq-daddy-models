@@ -12,48 +12,58 @@
   "components": [
     {
       "id": "karaoke",
-      "platform": "macos-arm64",
+      "platform": "all",
+      "shared": true,
       "filename": "QQ-Daddy-Stems-1.0.0-arm64-karaoke-2306cbdd5795e86a.pkg",
       "bytes": 848170005,
       "mib": 808.88,
       "parts_16mib": 51,
-      "sha256": "f47e5def18ef86985e75d75d1143a43712f85167d8a4f8fe5fe729f6bcb91df3"
+      "sha256": "f47e5def18ef86985e75d75d1143a43712f85167d8a4f8fe5fe729f6bcb91df3",
+      "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
       "id": "sw6",
-      "platform": "macos-arm64",
+      "platform": "all",
+      "shared": true,
       "filename": "QQ-Daddy-Stems-1.0.0-arm64-sw6-d2f301b0403cbf0f.pkg",
       "bytes": 422881043,
       "mib": 403.29,
       "parts_16mib": 26,
-      "sha256": "7d8d7d8117d705fa35f0d9c60d93ec47e06b356452c97cae397c6bacdc96825f"
+      "sha256": "7d8d7d8117d705fa35f0d9c60d93ec47e06b356452c97cae397c6bacdc96825f",
+      "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
       "id": "drumsep5",
-      "platform": "macos-arm64",
+      "platform": "all",
+      "shared": true,
       "filename": "QQ-Daddy-Stems-1.0.0-arm64-drumsep5-e317edee328dc5f5.pkg",
       "bytes": 406259364,
       "mib": 387.44,
       "parts_16mib": 25,
-      "sha256": "5c5a40ec0741312c37439d4de803c9889284b580bc4b98c1252a90045360d479"
+      "sha256": "5c5a40ec0741312c37439d4de803c9889284b580bc4b98c1252a90045360d479",
+      "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
       "id": "drumsep6",
-      "platform": "macos-arm64",
+      "platform": "all",
+      "shared": true,
       "filename": "QQ-Daddy-Stems-1.0.0-arm64-drumsep6-08bbc3ab4d98789c.pkg",
       "bytes": 405744454,
       "mib": 386.95,
       "parts_16mib": 25,
-      "sha256": "37aac018f113990e3434171602913f77c3083aa9ea990ed84c4db8fda50941c5"
+      "sha256": "37aac018f113990e3434171602913f77c3083aa9ea990ed84c4db8fda50941c5",
+      "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
       "id": "htdemucs",
-      "platform": "macos-arm64",
+      "platform": "all",
+      "shared": true,
       "filename": "QQ-Daddy-Stems-1.0.0-arm64-htdemucs-13972a300d3e8810.pkg",
       "bytes": 50821597,
       "mib": 48.47,
       "parts_16mib": 4,
-      "sha256": "f4fd358176fc898ac7ac5a86936dd2fcf09422a678a0f05d012b9d78c22a3559"
+      "sha256": "f4fd358176fc898ac7ac5a86936dd2fcf09422a678a0f05d012b9d78c22a3559",
+      "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
       "id": "karaoke-win-x64",
