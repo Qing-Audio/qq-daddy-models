@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "repo": "qq-daddy-models",
+  "version": "1.0.0",
+  "cadence": "persistent",
+  "source_repo": "Qing-Audio/QQ-Daddy",
+  "source_files": [
+    "packaging/macos/universal-inputs.json",
+    "packaging/stems-windows-x64-1.0.0.json.gz",
+    "App/Models/Pitch/"
+  ],
+  "components": [
+    {
+      "id": "karaoke",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-karaoke-2306cbdd5795e86a.pkg",
+      "bytes": 848170005,
+      "mib": 808.88,
+      "parts_16mib": 51,
+      "sha256": "f47e5def18ef86985e75d75d1143a43712f85167d8a4f8fe5fe729f6bcb91df3"
+    },
+    {
+      "id": "sw6",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-sw6-d2f301b0403cbf0f.pkg",
+      "bytes": 422881043,
+      "mib": 403.29,
+      "parts_16mib": 26,
+      "sha256": "7d8d7d8117d705fa35f0d9c60d93ec47e06b356452c97cae397c6bacdc96825f"
+    },
+    {
+      "id": "drumsep5",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-drumsep5-e317edee328dc5f5.pkg",
+      "bytes": 406259364,
+      "mib": 387.44,
+      "parts_16mib": 25,
+      "sha256": "5c5a40ec0741312c37439d4de803c9889284b580bc4b98c1252a90045360d479"
+    },
+    {
+      "id": "drumsep6",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-drumsep6-08bbc3ab4d98789c.pkg",
+      "bytes": 405744454,
+      "mib": 386.95,
+      "parts_16mib": 25,
+      "sha256": "37aac018f113990e3434171602913f77c3083aa9ea990ed84c4db8fda50941c5"
+    },
+    {
+      "id": "htdemucs",
+      "platform": "macos-arm64",
+      "filename": "QQ-Daddy-Stems-1.0.0-arm64-htdemucs-13972a300d3e8810.pkg",
+      "bytes": 50821597,
+      "mib": 48.47,
+      "parts_16mib": 4,
+      "sha256": "f4fd358176fc898ac7ac5a86936dd2fcf09422a678a0f05d012b9d78c22a3559"
+    },
+    {
+      "id": "karaoke-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-karaoke-75f521869c3aa42376a3.zip",
+      "bytes": null,
+      "dl_mib": 811.25,
+      "installed_mib": 870.8,
+      "file_count": 2,
+      "sha256": "d1d0c9fc71bb1cb01bfe0a3f6aa712cb106592bf3d5160aec6da7398c0b0ca9d"
+    },
+    {
+      "id": "sw6-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-sw6-d2f301b0403cbf0f9606.zip",
+      "bytes": null,
+      "dl_mib": 419.94,
+      "installed_mib": 667.02,
+      "file_count": 2,
+      "sha256": "80d8494dba145d74859bca583a0155c8c43745887258c9b1078773b02b574d8f"
+    },
+    {
+      "id": "drumsep5-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-drumsep5-f08c772218abf01ed1a4.zip",
+      "bytes": null,
+      "dl_mib": 388.55,
+      "installed_mib": 417.42,
+      "file_count": 2,
+      "sha256": "4f6fae8eba96973f469d5db1a65396f653b17c69061c3c2f2a44762028c6072f"
+    },
+    {
+      "id": "drumsep6-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-drumsep6-62c26408cacf9f2d1c54.zip",
+      "bytes": null,
+      "dl_mib": 388.09,
+      "installed_mib": 417.43,
+      "file_count": 2,
+      "sha256": "5d544a235202c34ce04d5442d8c42e70c72c834f40641bc4"
+    },
+    {
+      "id": "htdemucs-win-x64",
+      "platform": "windows-x64",
+      "filename": "qqd-htdemucs-13972a300d3e8810056b.zip",
+      "bytes": null,
+      "dl_mib": 48.62,
+      "installed_mib": 52.45,
+      "file_count": 2,
+      "sha256": "0cc9b4b89a6697e285a19c82e827601b6b07a68dd595d1e4abc0e5417ba01b19"
+    },
+    {
+      "id": "concert-notes",
+      "platform": "all",
+      "filename": "concert-notes.onnx",
+      "bytes": 81850088,
+      "mib": 78.06,
+      "sha256": null,
+      "note": "Pitch model from Qing-Audio/QQ-Daddy App/Models/Pitch/concert-notes.onnx"
+    },
+    {
+      "id": "nmp",
+      "platform": "all",
+      "filename": "nmp.onnx",
+      "bytes": null,
+      "mib": 0.22,
+      "sha256": null,
+      "note": "Pitch model from Qing-Audio/QQ-Daddy App/Models/Pitch/nmp.onnx"
+    }
+  ]
+}
