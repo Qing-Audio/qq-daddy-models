@@ -4,6 +4,12 @@
   "version": "1.0.0",
   "cadence": "persistent",
   "source_repo": "Qing-Audio/QQ-Daddy",
+  "cn_mirror_policy": {
+    "strategy": "cn-mirror-first",
+    "hf_endpoint": "https://hf-mirror.com",
+    "github_fallback": "https://github.com/Qing-Audio/qq-daddy-models/releases/download/v1.0.0",
+    "note": "Raw upstream stem checkpoints (karaoke, sw6, htdemucs, drumsep6) are mirrored bit-for-bit on hf-mirror.com. Qing-Audio-converted ONNX weights (concert-notes.onnx, drumsep.onnx) and standalone nmp.onnx have no direct CN mirror and are published in Qing-Audio/qq-daddy-models v1.0.0."
+  },
   "source_files": [
     "packaging/macos/universal-inputs.json",
     "packaging/stems-windows-x64-1.0.0.json.gz",
@@ -19,6 +25,12 @@
       "mib": 808.88,
       "parts_16mib": 51,
       "sha256": "f47e5def18ef86985e75d75d1143a43712f85167d8a4f8fe5fe729f6bcb91df3",
+      "cn_mirror_raw": {
+        "url": "https://hf-mirror.com/Sucial/MSST-WebUI/resolve/90b617b15bd0dc0b784f3d361faca1b51173fe44/All_Models/vocal_models/model_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+        "filename": "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+        "bytes": 913096801,
+        "sha256": "1de20d459332fe8869aeb01327a31df0032262706e1365114e852dc271779813"
+      },
       "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
@@ -30,6 +42,13 @@
       "mib": 403.29,
       "parts_16mib": 26,
       "sha256": "7d8d7d8117d705fa35f0d9c60d93ec47e06b356452c97cae397c6bacdc96825f",
+      "cn_mirror_raw": {
+        "url": "https://hf-mirror.com/enerjazzer/BS-ROFO-SW-Fixed/resolve/main/BS-Rofo-SW-Fixed.ckpt",
+        "config_url": "https://hf-mirror.com/enerjazzer/BS-ROFO-SW-Fixed/resolve/main/BS-Rofo-SW-Fixed.yaml",
+        "filename": "BS-Rofo-SW-Fixed.ckpt",
+        "bytes": 699412152,
+        "sha256": "24e7d35ee9c64415673d3fd33e06a67cac2c103c5df6267ba1576459c775916e"
+      },
       "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
@@ -52,6 +71,13 @@
       "mib": 386.95,
       "parts_16mib": 25,
       "sha256": "37aac018f113990e3434171602913f77c3083aa9ea990ed84c4db8fda50941c5",
+      "cn_mirror_raw": {
+        "url": "https://hf-mirror.com/Sucial/MSST-WebUI/resolve/90b617b15bd0dc0b784f3d361faca1b51173fe44/All_Models/multi_stem_models/aufr33-jarredou_DrumSep_model_mdx23c_ep_141_sdr_10.8059.ckpt",
+        "filename": "aufr33-jarredou_DrumSep_model_mdx23c_ep_141_sdr_10.8059.ckpt",
+        "bytes": 437652699,
+        "sha256": "d2a4aa53eb584d21eead358a4e66d1882ad182911be018f052b5da73be9096d0",
+        "note": "Raw PyTorch checkpoint on hf-mirror.com; QQ-Daddy pkg wraps the ONNX export (drumsep.onnx)"
+      },
       "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
@@ -63,6 +89,12 @@
       "mib": 48.47,
       "parts_16mib": 4,
       "sha256": "f4fd358176fc898ac7ac5a86936dd2fcf09422a678a0f05d012b9d78c22a3559",
+      "cn_mirror_raw": {
+        "url": "https://hf-mirror.com/Sucial/MSST-WebUI/resolve/90b617b15bd0dc0b784f3d361faca1b51173fe44/All_Models/multi_stem_models/HTDemucs4_6stems.th",
+        "filename": "5c90dfd2-34c22ccb.th",
+        "bytes": 54996327,
+        "sha256": "34c22ccb381c6f9fdbf324f04e1e2fe21aaaf293f5ded163a162697ff9a02ddd"
+      },
       "note": "Platform-independent model weights shared by macOS arm64 and x86_64 (legacy -arm64- filename from 1.0.0 pkg build)"
     },
     {
@@ -118,20 +150,28 @@
     {
       "id": "concert-notes",
       "platform": "all",
+      "shared": true,
       "filename": "concert-notes.onnx",
       "bytes": 81850088,
       "mib": 78.06,
-      "sha256": null,
-      "note": "Pitch model from Qing-Audio/QQ-Daddy App/Models/Pitch/concert-notes.onnx"
+      "sha256": "9045e62b30c1ef08a9565b46f58eb1c3b7bb8fa34a5b4079b28baa92896c2e85",
+      "license": "CC-BY-4.0",
+      "cn_mirror_available": false,
+      "release_url": "https://github.com/Qing-Audio/qq-daddy-models/releases/download/v1.0.0/concert-notes.onnx",
+      "note": "Qing-Audio ONNX export of Qiuqiang Kong piano transcription model (App/Models/Pitch/concert-notes.onnx); no CN mirror equivalent"
     },
     {
       "id": "nmp",
       "platform": "all",
+      "shared": true,
       "filename": "nmp.onnx",
-      "bytes": null,
+      "bytes": 230444,
       "mib": 0.22,
-      "sha256": null,
-      "note": "Pitch model from Qing-Audio/QQ-Daddy App/Models/Pitch/nmp.onnx"
+      "sha256": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec",
+      "license": "Apache-2.0",
+      "cn_mirror_available": false,
+      "release_url": "https://github.com/Qing-Audio/qq-daddy-models/releases/download/v1.0.0/nmp.onnx",
+      "note": "Unmodified Spotify Basic Pitch 0.4.0 ONNX model (App/Models/Pitch/nmp.onnx); also bundled inside basic-pitch==0.4.0 on CN PyPI"
     }
   ]
 }
